@@ -1,0 +1,12 @@
+{
+  "name": "llm-gateway",
+  "version": "0.1.0",
+  "description": "One endpoint in front of every LLM call: per-user API keys, quota checks before the request, token logging, and a global spend cap.",
+  "type": "module",
+  "license": "MIT",
+  "scripts": {
+    "start": "node src/server.ts",
+    "test": "node test/smoke.ts"
+  },
+  "engines": { "node": ">=22" }
+}

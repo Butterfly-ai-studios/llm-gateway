@@ -1,0 +1,4 @@
+[
+  { "key": "demo-key", "name": "demo", "dailyTokenBudget": 100000 },
+  { "key": "app-key", "name": "my-app", "dailyTokenBudget": 20000 }
+]

@@ -1,3 +1,5 @@
+![LLM Gateway](banner.png)
+
 # llm-gateway
 
 **One endpoint in front of every LLM call — per-user API keys, quota checked *before* the request, every token logged, and a global spend cap that says 429.**
